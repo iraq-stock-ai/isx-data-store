@@ -9917,6 +9917,15 @@
   ],
   "BNOI": [
     {
+      "date": "29/11/2026",
+      "sessionNumber": "213",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 3,
+      "shares": 4950823,
+      "value": 16238699
+    },
+    {
       "date": "26/11/2026",
       "sessionNumber": "212",
       "market": "النظامي",
@@ -14495,6 +14504,15 @@
     }
   ],
   "BGUC": [
+    {
+      "date": "29/11/2026",
+      "sessionNumber": "213",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 4,
+      "shares": 11165043,
+      "value": 3237862
+    },
     {
       "date": "26/11/2026",
       "sessionNumber": "212",
