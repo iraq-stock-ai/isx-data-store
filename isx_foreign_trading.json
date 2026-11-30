@@ -14505,6 +14505,15 @@
   ],
   "BGUC": [
     {
+      "date": "30/11/2026",
+      "sessionNumber": "214",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 3,
+      "shares": 55499669,
+      "value": 16094904
+    },
+    {
       "date": "29/11/2026",
       "sessionNumber": "213",
       "market": "النظامي",
