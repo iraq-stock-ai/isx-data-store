@@ -9926,6 +9926,15 @@
   ],
   "BNOI": [
     {
+      "date": "03/12/2026",
+      "sessionNumber": "217",
+      "market": "النظامي",
+      "direction": "sell",
+      "trades": 48,
+      "shares": 28888841,
+      "value": 86917844
+    },
+    {
       "date": "01/12/2026",
       "sessionNumber": "215",
       "market": "النظامي",
