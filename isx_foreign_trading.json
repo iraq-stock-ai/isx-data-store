@@ -1,6 +1,15 @@
 {
   "BBOB": [
     {
+      "date": "06/12/2026",
+      "sessionNumber": "218",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 11,
+      "shares": 500000,
+      "value": 1250000
+    },
+    {
       "date": "26/11/2026",
       "sessionNumber": "212",
       "market": "النظامي",
@@ -2999,6 +3008,15 @@
     }
   ],
   "BMNS": [
+    {
+      "date": "06/12/2026",
+      "sessionNumber": "218",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 6,
+      "shares": 1200000,
+      "value": 2200000
+    },
     {
       "date": "23/11/2026",
       "sessionNumber": "209",
@@ -6549,6 +6567,15 @@
     }
   ],
   "TASC": [
+    {
+      "date": "06/12/2026",
+      "sessionNumber": "218",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 2,
+      "shares": 71000,
+      "value": 994000
+    },
     {
       "date": "02/12/2026",
       "sessionNumber": "216",
@@ -17138,6 +17165,15 @@
     }
   ],
   "HPAL": [
+    {
+      "date": "06/12/2026",
+      "sessionNumber": "218",
+      "market": "الشركات غير المفصحة",
+      "direction": "sell",
+      "trades": 2,
+      "shares": 169463,
+      "value": 3427625
+    },
     {
       "date": "05/10/2026",
       "sessionNumber": "174",
