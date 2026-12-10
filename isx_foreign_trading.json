@@ -6568,6 +6568,15 @@
   ],
   "TASC": [
     {
+      "date": "09/12/2026",
+      "sessionNumber": "221",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 33,
+      "shares": 2040000,
+      "value": 26860182
+    },
+    {
       "date": "08/12/2026",
       "sessionNumber": "220",
       "market": "النظامي",
@@ -14595,6 +14604,15 @@
   ],
   "BGUC": [
     {
+      "date": "09/12/2026",
+      "sessionNumber": "221",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 2,
+      "shares": 25000000,
+      "value": 7250000
+    },
+    {
       "date": "07/12/2026",
       "sessionNumber": "219",
       "market": "النظامي",
@@ -15824,6 +15842,15 @@
     }
   ],
   "BIIB": [
+    {
+      "date": "09/12/2026",
+      "sessionNumber": "221",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 1,
+      "shares": 1888311,
+      "value": 1680596
+    },
     {
       "date": "08/12/2026",
       "sessionNumber": "220",
