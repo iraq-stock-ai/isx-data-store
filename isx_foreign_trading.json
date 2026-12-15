@@ -3009,6 +3009,15 @@
   ],
   "BMNS": [
     {
+      "date": "14/12/2026",
+      "sessionNumber": "223",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 1,
+      "shares": 56200,
+      "value": 101722
+    },
+    {
       "date": "06/12/2026",
       "sessionNumber": "218",
       "market": "النظامي",
@@ -6567,6 +6576,15 @@
     }
   ],
   "TASC": [
+    {
+      "date": "14/12/2026",
+      "sessionNumber": "223",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 2,
+      "shares": 81880,
+      "value": 1080074
+    },
     {
       "date": "13/12/2026",
       "sessionNumber": "222",
