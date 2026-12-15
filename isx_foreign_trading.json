@@ -20758,6 +20758,15 @@
   ],
   "OMWJ": [
     {
+      "date": "15/12/2026",
+      "sessionNumber": "224",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 4,
+      "shares": 3000,
+      "value": 345000
+    },
+    {
       "date": "28/10/2026",
       "sessionNumber": "191",
       "market": "النظامي",
