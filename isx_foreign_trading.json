@@ -14640,6 +14640,15 @@
   ],
   "BGUC": [
     {
+      "date": "16/12/2026",
+      "sessionNumber": "225",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 1,
+      "shares": 25000000,
+      "value": 7250000
+    },
+    {
       "date": "13/12/2026",
       "sessionNumber": "222",
       "market": "النظامي",
@@ -20757,6 +20766,15 @@
     }
   ],
   "OMWJ": [
+    {
+      "date": "16/12/2026",
+      "sessionNumber": "225",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 1,
+      "shares": 3000,
+      "value": 336000
+    },
     {
       "date": "15/12/2026",
       "sessionNumber": "224",
