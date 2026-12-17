@@ -22,7 +22,7 @@
       "BHAM",
       "BAME"
     ],
-    "last_run": "2026-12-16T22:28:16Z"
+    "last_run": "2026-12-17T19:29:26Z"
   },
   "symbols": {
     "BROI": {
@@ -30,12 +30,12 @@
       "min_rsi_date": "2025-05-08",
       "close_at_min_rsi": 0.77,
       "last_rsi": 47.8208,
-      "last_rsi_date": "2026-12-16",
+      "last_rsi_date": "2026-12-17",
       "last_close": 0.46,
-      "records_used": 913,
+      "records_used": 914,
       "excluded_zero_close": 26,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "AAHP": {
       "min_rsi": 15.9647,
@@ -47,7 +47,7 @@
       "records_used": 246,
       "excluded_zero_close": 103,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "NAHF": {
       "min_rsi": 21.6151,
@@ -59,19 +59,19 @@
       "records_used": 79,
       "excluded_zero_close": 145,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "NHAM": {
       "min_rsi": 19.1565,
       "min_rsi_date": "2026-10-25",
       "close_at_min_rsi": 2.87,
       "last_rsi": 68.661,
-      "last_rsi_date": "2026-12-16",
+      "last_rsi_date": "2026-12-17",
       "last_close": 3.44,
-      "records_used": 208,
+      "records_used": 209,
       "excluded_zero_close": 100,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "AIRP": {
       "min_rsi": 14.0848,
@@ -83,7 +83,7 @@
       "records_used": 380,
       "excluded_zero_close": 126,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "SIGT": {
       "min_rsi": 15.0905,
@@ -95,31 +95,31 @@
       "records_used": 319,
       "excluded_zero_close": 29,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "HTVM": {
       "min_rsi": 26.2581,
       "min_rsi_date": "2026-10-28",
       "close_at_min_rsi": 10.0,
-      "last_rsi": 42.0478,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 11.0,
-      "records_used": 257,
+      "last_rsi": 41.4398,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 10.95,
+      "records_used": 258,
       "excluded_zero_close": 78,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BIBI": {
       "min_rsi": 13.733,
       "min_rsi_date": "2024-11-28",
       "close_at_min_rsi": 0.26,
       "last_rsi": 65.4916,
-      "last_rsi_date": "2026-12-06",
+      "last_rsi_date": "2026-12-17",
       "last_close": 0.39,
-      "records_used": 946,
+      "records_used": 947,
       "excluded_zero_close": 31,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BEFI": {
       "min_rsi": 25.5214,
@@ -131,19 +131,19 @@
       "records_used": 664,
       "excluded_zero_close": 28,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BNAI": {
       "min_rsi": 14.4812,
       "min_rsi_date": "2023-07-31",
       "close_at_min_rsi": 0.5,
       "last_rsi": 71.3091,
-      "last_rsi_date": "2026-11-15",
+      "last_rsi_date": "2026-12-17",
       "last_close": 1.0,
-      "records_used": 128,
+      "records_used": 129,
       "excluded_zero_close": 130,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IHLI": {
       "min_rsi": 13.1056,
@@ -155,7 +155,7 @@
       "records_used": 447,
       "excluded_zero_close": 60,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "HBAY": {
       "min_rsi": 21.0578,
@@ -167,19 +167,19 @@
       "records_used": 487,
       "excluded_zero_close": 93,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "SBPT": {
       "min_rsi": 12.1556,
       "min_rsi_date": "2026-01-14",
       "close_at_min_rsi": 23.0,
-      "last_rsi": 46.7768,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 17.9,
-      "records_used": 1070,
+      "last_rsi": 47.9292,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 18.0,
+      "records_used": 1071,
       "excluded_zero_close": 16,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IBPM": {
       "min_rsi": 34.3195,
@@ -191,7 +191,7 @@
       "records_used": 131,
       "excluded_zero_close": 145,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BAMS": {
       "min_rsi": 42.3729,
@@ -203,19 +203,19 @@
       "records_used": 20,
       "excluded_zero_close": 149,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BMNS": {
       "min_rsi": 11.4293,
       "min_rsi_date": "2025-03-05",
       "close_at_min_rsi": 1.48,
-      "last_rsi": 36.8001,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 1.8,
-      "records_used": 1145,
+      "last_rsi": 46.994,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 1.83,
+      "records_used": 1146,
       "excluded_zero_close": 5,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BTIB": {
       "min_rsi": 0.0,
@@ -227,7 +227,7 @@
       "records_used": 355,
       "excluded_zero_close": 83,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BANS": {
       "min_rsi": 0.0,
@@ -239,7 +239,7 @@
       "records_used": 32,
       "excluded_zero_close": 141,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BASH": {
       "min_rsi": 15.3967,
@@ -251,19 +251,19 @@
       "records_used": 879,
       "excluded_zero_close": 20,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "HBAG": {
       "min_rsi": 17.7719,
       "min_rsi_date": "2024-07-02",
       "close_at_min_rsi": 10.0,
-      "last_rsi": 54.0979,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 13.0,
-      "records_used": 825,
+      "last_rsi": 46.6975,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 12.8,
+      "records_used": 826,
       "excluded_zero_close": 54,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "HPAL": {
       "min_rsi": 25.2361,
@@ -275,7 +275,7 @@
       "records_used": 347,
       "excluded_zero_close": 23,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "SKTA": {
       "min_rsi": 6.5425,
@@ -287,7 +287,7 @@
       "records_used": 928,
       "excluded_zero_close": 43,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "HKAR": {
       "min_rsi": 6.1141,
@@ -299,67 +299,67 @@
       "records_used": 299,
       "excluded_zero_close": 127,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IMCM": {
       "min_rsi": 14.7038,
       "min_rsi_date": "2026-12-14",
       "close_at_min_rsi": 0.57,
       "last_rsi": 19.3871,
-      "last_rsi_date": "2026-12-16",
+      "last_rsi_date": "2026-12-17",
       "last_close": 0.59,
-      "records_used": 162,
+      "records_used": 163,
       "excluded_zero_close": 37,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "HISH": {
       "min_rsi": 12.3403,
       "min_rsi_date": "2025-01-15",
       "close_at_min_rsi": 9.36,
-      "last_rsi": 56.4797,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 9.25,
-      "records_used": 890,
+      "last_rsi": 49.1329,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 9.14,
+      "records_used": 891,
       "excluded_zero_close": 14,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "TASC": {
       "min_rsi": 14.9516,
       "min_rsi_date": "2021-12-01",
       "close_at_min_rsi": 6.79,
-      "last_rsi": 29.1669,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 13.0,
-      "records_used": 1212,
+      "last_rsi": 35.1011,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 13.2,
+      "records_used": 1213,
       "excluded_zero_close": 0,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "SAEI": {
       "min_rsi": 21.6522,
       "min_rsi_date": "2026-11-17",
       "close_at_min_rsi": 1.0,
-      "last_rsi": 34.5181,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 1.03,
-      "records_used": 506,
+      "last_rsi": 50.0818,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 1.17,
+      "records_used": 507,
       "excluded_zero_close": 39,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "TZNI": {
       "min_rsi": 20.4417,
       "min_rsi_date": "2025-03-13",
       "close_at_min_rsi": 2.2,
       "last_rsi": 34.1065,
-      "last_rsi_date": "2026-12-16",
+      "last_rsi_date": "2026-12-17",
       "last_close": 3.33,
-      "records_used": 543,
+      "records_used": 544,
       "excluded_zero_close": 17,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IMOS": {
       "min_rsi": 21.8222,
@@ -371,55 +371,55 @@
       "records_used": 840,
       "excluded_zero_close": 22,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IITC": {
       "min_rsi": 19.8541,
       "min_rsi_date": "2026-12-06",
       "close_at_min_rsi": 15.25,
       "last_rsi": 22.3078,
-      "last_rsi_date": "2026-12-16",
+      "last_rsi_date": "2026-12-17",
       "last_close": 15.0,
-      "records_used": 736,
+      "records_used": 737,
       "excluded_zero_close": 65,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BNOI": {
       "min_rsi": 8.7462,
       "min_rsi_date": "2022-05-25",
       "close_at_min_rsi": 1.03,
-      "last_rsi": 39.8317,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 3.01,
-      "records_used": 1196,
+      "last_rsi": 42.0303,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 3.03,
+      "records_used": 1197,
       "excluded_zero_close": 9,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BIIB": {
       "min_rsi": 13.0997,
       "min_rsi_date": "2025-08-21",
       "close_at_min_rsi": 1.01,
-      "last_rsi": 51.5408,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 0.95,
-      "records_used": 905,
+      "last_rsi": 50.2994,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 0.94,
+      "records_used": 906,
       "excluded_zero_close": 7,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BUND": {
       "min_rsi": 5.1846,
       "min_rsi_date": "2022-07-06",
       "close_at_min_rsi": 0.06,
       "last_rsi": 65.4986,
-      "last_rsi_date": "2026-12-16",
+      "last_rsi_date": "2026-12-17",
       "last_close": 0.06,
-      "records_used": 650,
+      "records_used": 651,
       "excluded_zero_close": 72,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "INCP": {
       "min_rsi": 17.8705,
@@ -431,31 +431,31 @@
       "records_used": 618,
       "excluded_zero_close": 33,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "NDSA": {
       "min_rsi": 19.204,
       "min_rsi_date": "2022-05-17",
       "close_at_min_rsi": 0.39,
       "last_rsi": 39.7509,
-      "last_rsi_date": "2026-12-13",
+      "last_rsi_date": "2026-12-17",
       "last_close": 0.65,
-      "records_used": 314,
+      "records_used": 315,
       "excluded_zero_close": 118,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BSUC": {
       "min_rsi": 0.0,
       "min_rsi_date": "2021-04-25",
       "close_at_min_rsi": 0.39,
       "last_rsi": 37.5328,
-      "last_rsi_date": "2026-12-16",
+      "last_rsi_date": "2026-12-17",
       "last_close": 0.2,
-      "records_used": 988,
+      "records_used": 989,
       "excluded_zero_close": 23,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BTRI": {
       "min_rsi": 13.7829,
@@ -467,19 +467,19 @@
       "records_used": 140,
       "excluded_zero_close": 124,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BKUI": {
       "min_rsi": 0.0,
       "min_rsi_date": "2021-07-11",
       "close_at_min_rsi": 1.0,
-      "last_rsi": 38.8052,
-      "last_rsi_date": "2026-12-07",
-      "last_close": 1.0,
-      "records_used": 274,
+      "last_rsi": 33.6606,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 0.9,
+      "records_used": 275,
       "excluded_zero_close": 72,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BINI": {
       "min_rsi": 11.8924,
@@ -491,7 +491,7 @@
       "records_used": 127,
       "excluded_zero_close": 128,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BLAD": {
       "min_rsi": 16.0839,
@@ -503,7 +503,7 @@
       "records_used": 472,
       "excluded_zero_close": 104,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BIDB": {
       "min_rsi": 100.0,
@@ -515,7 +515,7 @@
       "records_used": 23,
       "excluded_zero_close": 156,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BTRU": {
       "min_rsi": 50.0,
@@ -527,7 +527,7 @@
       "records_used": 38,
       "excluded_zero_close": 156,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "HSAD": {
       "min_rsi": 40.0191,
@@ -539,7 +539,7 @@
       "records_used": 145,
       "excluded_zero_close": 96,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "VAMF": {
       "min_rsi": 30.7157,
@@ -551,19 +551,19 @@
       "records_used": 107,
       "excluded_zero_close": 137,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "NAME": {
       "min_rsi": 18.2646,
       "min_rsi_date": "2026-11-17",
       "close_at_min_rsi": 0.62,
       "last_rsi": 44.3539,
-      "last_rsi_date": "2026-12-14",
+      "last_rsi_date": "2026-12-17",
       "last_close": 0.74,
-      "records_used": 438,
+      "records_used": 439,
       "excluded_zero_close": 47,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "SBAG": {
       "min_rsi": 20.5825,
@@ -575,7 +575,7 @@
       "records_used": 160,
       "excluded_zero_close": 68,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "VKHF": {
       "min_rsi": 16.6667,
@@ -587,7 +587,7 @@
       "records_used": 55,
       "excluded_zero_close": 147,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "VZAF": {
       "min_rsi": 23.5294,
@@ -599,7 +599,7 @@
       "records_used": 38,
       "excluded_zero_close": 147,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IMCI": {
       "min_rsi": 52.4598,
@@ -611,7 +611,7 @@
       "records_used": 61,
       "excluded_zero_close": 159,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IMIB": {
       "min_rsi": 24.2301,
@@ -623,43 +623,43 @@
       "records_used": 534,
       "excluded_zero_close": 97,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "AISP": {
       "min_rsi": 15.6321,
       "min_rsi_date": "2025-03-12",
       "close_at_min_rsi": 7.25,
       "last_rsi": 64.926,
-      "last_rsi_date": "2026-12-16",
+      "last_rsi_date": "2026-12-17",
       "last_close": 6.1,
-      "records_used": 1018,
+      "records_used": 1019,
       "excluded_zero_close": 19,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IIDP": {
       "min_rsi": 17.9837,
       "min_rsi_date": "2026-08-02",
       "close_at_min_rsi": 2.11,
-      "last_rsi": 66.484,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 2.17,
-      "records_used": 661,
+      "last_rsi": 69.8864,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 2.24,
+      "records_used": 662,
       "excluded_zero_close": 20,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IFCM": {
       "min_rsi": 13.3801,
       "min_rsi_date": "2025-03-12",
       "close_at_min_rsi": 3.0,
-      "last_rsi": 42.1095,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 2.6,
-      "records_used": 976,
+      "last_rsi": 44.4314,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 2.62,
+      "records_used": 977,
       "excluded_zero_close": 2,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IKLV": {
       "min_rsi": 13.7413,
@@ -671,19 +671,19 @@
       "records_used": 841,
       "excluded_zero_close": 47,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IMAP": {
       "min_rsi": 13.3503,
       "min_rsi_date": "2022-08-02",
       "close_at_min_rsi": 1.45,
-      "last_rsi": 29.4934,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 1.98,
-      "records_used": 1150,
+      "last_rsi": 28.6152,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 1.97,
+      "records_used": 1151,
       "excluded_zero_close": 7,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "SMOF": {
       "min_rsi": 13.2591,
@@ -695,7 +695,7 @@
       "records_used": 623,
       "excluded_zero_close": 86,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "SNUC": {
       "min_rsi": 20.4908,
@@ -707,19 +707,19 @@
       "records_used": 399,
       "excluded_zero_close": 101,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IHFI": {
       "min_rsi": 10.951,
       "min_rsi_date": "2024-08-15",
       "close_at_min_rsi": 1.5,
       "last_rsi": 42.926,
-      "last_rsi_date": "2026-12-16",
+      "last_rsi_date": "2026-12-17",
       "last_close": 0.88,
-      "records_used": 375,
+      "records_used": 376,
       "excluded_zero_close": 111,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BUOI": {
       "min_rsi": 18.3656,
@@ -731,19 +731,19 @@
       "records_used": 191,
       "excluded_zero_close": 119,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IBSD": {
       "min_rsi": 12.2776,
       "min_rsi_date": "2022-12-27",
       "close_at_min_rsi": 3.3,
-      "last_rsi": 24.8618,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 5.31,
-      "records_used": 1227,
+      "last_rsi": 24.3866,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 5.3,
+      "records_used": 1228,
       "excluded_zero_close": 0,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BELF": {
       "min_rsi": 19.9493,
@@ -755,19 +755,19 @@
       "records_used": 291,
       "excluded_zero_close": 90,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BBOB": {
       "min_rsi": 15.708,
       "min_rsi_date": "2026-02-03",
       "close_at_min_rsi": 2.93,
-      "last_rsi": 29.1043,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 2.41,
-      "records_used": 1215,
+      "last_rsi": 25.4853,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 2.38,
+      "records_used": 1216,
       "excluded_zero_close": 11,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BIME": {
       "min_rsi": 9.824,
@@ -779,19 +779,19 @@
       "records_used": 1033,
       "excluded_zero_close": 24,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BGUC": {
       "min_rsi": 7.6813,
       "min_rsi_date": "2025-09-01",
       "close_at_min_rsi": 0.27,
       "last_rsi": 46.2918,
-      "last_rsi_date": "2026-12-16",
+      "last_rsi_date": "2026-12-17",
       "last_close": 0.29,
-      "records_used": 1073,
+      "records_used": 1074,
       "excluded_zero_close": 5,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "HMAN": {
       "min_rsi": 18.3084,
@@ -803,7 +803,7 @@
       "records_used": 639,
       "excluded_zero_close": 73,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "HASH": {
       "min_rsi": 19.9855,
@@ -815,31 +815,31 @@
       "records_used": 475,
       "excluded_zero_close": 73,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "AMAP": {
       "min_rsi": 29.0966,
       "min_rsi_date": "2026-09-15",
       "close_at_min_rsi": 0.31,
       "last_rsi": 35.4744,
-      "last_rsi_date": "2026-12-15",
+      "last_rsi_date": "2026-12-17",
       "last_close": 0.29,
-      "records_used": 188,
+      "records_used": 189,
       "excluded_zero_close": 71,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IRMC": {
       "min_rsi": 8.0321,
       "min_rsi_date": "2021-05-26",
       "close_at_min_rsi": 9.2,
       "last_rsi": 41.4148,
-      "last_rsi_date": "2026-12-16",
+      "last_rsi_date": "2026-12-17",
       "last_close": 2.13,
-      "records_used": 780,
+      "records_used": 781,
       "excluded_zero_close": 69,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IKHC": {
       "min_rsi": 16.3544,
@@ -851,7 +851,7 @@
       "records_used": 499,
       "excluded_zero_close": 45,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "NGIR": {
       "min_rsi": 4.2002,
@@ -863,7 +863,7 @@
       "records_used": 312,
       "excluded_zero_close": 95,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "AMEF": {
       "min_rsi": 2.9371,
@@ -875,7 +875,7 @@
       "records_used": 235,
       "excluded_zero_close": 142,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "AIPM": {
       "min_rsi": 18.9989,
@@ -887,7 +887,7 @@
       "records_used": 697,
       "excluded_zero_close": 67,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IELI": {
       "min_rsi": 16.9565,
@@ -899,19 +899,19 @@
       "records_used": 188,
       "excluded_zero_close": 43,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "ITLI": {
       "min_rsi": 17.2912,
       "min_rsi_date": "2026-03-04",
       "close_at_min_rsi": 1.17,
-      "last_rsi": 45.9022,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 1.18,
-      "records_used": 234,
+      "last_rsi": 43.077,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 1.17,
+      "records_used": 235,
       "excluded_zero_close": 11,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IICM": {
       "min_rsi": 12.3554,
@@ -923,7 +923,7 @@
       "records_used": 547,
       "excluded_zero_close": 34,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "IIEW": {
       "min_rsi": 16.6241,
@@ -935,19 +935,19 @@
       "records_used": 290,
       "excluded_zero_close": 112,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BCOI": {
       "min_rsi": 7.5968,
       "min_rsi_date": "2021-11-28",
       "close_at_min_rsi": 0.48,
-      "last_rsi": 37.9301,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 0.47,
-      "records_used": 1161,
+      "last_rsi": 33.1646,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 0.46,
+      "records_used": 1162,
       "excluded_zero_close": 3,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BINT": {
       "min_rsi": 14.9619,
@@ -959,19 +959,19 @@
       "records_used": 432,
       "excluded_zero_close": 84,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "SMRI": {
       "min_rsi": 9.6614,
       "min_rsi_date": "2023-05-30",
       "close_at_min_rsi": 8.89,
-      "last_rsi": 36.7139,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 1.81,
-      "records_used": 1135,
+      "last_rsi": 39.0274,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 1.85,
+      "records_used": 1136,
       "excluded_zero_close": 3,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "VWIF": {
       "min_rsi": 22.6415,
@@ -983,7 +983,7 @@
       "records_used": 68,
       "excluded_zero_close": 142,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "HNTI": {
       "min_rsi": 16.6619,
@@ -995,7 +995,7 @@
       "records_used": 494,
       "excluded_zero_close": 94,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "ABAP": {
       "min_rsi": 18.5554,
@@ -1007,7 +1007,7 @@
       "records_used": 211,
       "excluded_zero_close": 44,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BWAI": {
       "min_rsi": 27.2522,
@@ -1019,7 +1019,7 @@
       "records_used": 134,
       "excluded_zero_close": 22,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BBAY": {
       "min_rsi": 18.6507,
@@ -1031,7 +1031,7 @@
       "records_used": 49,
       "excluded_zero_close": 159,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BCIH": {
       "min_rsi": 0.0,
@@ -1043,7 +1043,7 @@
       "records_used": 126,
       "excluded_zero_close": 156,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BQAB": {
       "min_rsi": 0.0,
@@ -1055,7 +1055,7 @@
       "records_used": 26,
       "excluded_zero_close": 151,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BMUI": {
       "min_rsi": 50.0,
@@ -1067,19 +1067,19 @@
       "records_used": 41,
       "excluded_zero_close": 156,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BMFI": {
       "min_rsi": 7.3214,
       "min_rsi_date": "2024-11-04",
       "close_at_min_rsi": 0.15,
-      "last_rsi": 44.5457,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 0.11,
-      "records_used": 954,
+      "last_rsi": 32.3242,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 0.1,
+      "records_used": 955,
       "excluded_zero_close": 52,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BRTB": {
       "min_rsi": 61.2903,
@@ -1091,7 +1091,7 @@
       "records_used": 15,
       "excluded_zero_close": 156,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BAIB": {
       "min_rsi": 0.0,
@@ -1103,19 +1103,19 @@
       "records_used": 158,
       "excluded_zero_close": 146,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "OMWJ": {
       "min_rsi": 43.4371,
       "min_rsi_date": "2026-12-13",
       "close_at_min_rsi": 110.4,
-      "last_rsi": 46.4373,
-      "last_rsi_date": "2026-12-16",
-      "last_close": 113.0,
-      "records_used": 37,
+      "last_rsi": 47.6673,
+      "last_rsi_date": "2026-12-17",
+      "last_close": 114.0,
+      "records_used": 38,
       "excluded_zero_close": 0,
       "data_quality_warning": false,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     },
     "BERI": {
       "min_rsi": 100.0,
@@ -1127,7 +1127,7 @@
       "records_used": 17,
       "excluded_zero_close": 158,
       "data_quality_warning": true,
-      "last_updated": "2026-12-16T22:28:16Z"
+      "last_updated": "2026-12-17T19:29:26Z"
     }
   }
 }
