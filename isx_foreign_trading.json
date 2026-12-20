@@ -3009,6 +3009,15 @@
   ],
   "BMNS": [
     {
+      "date": "20/12/2026",
+      "sessionNumber": "227",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 1,
+      "shares": 30000,
+      "value": 54900
+    },
+    {
       "date": "17/12/2026",
       "sessionNumber": "226",
       "market": "النظامي",
