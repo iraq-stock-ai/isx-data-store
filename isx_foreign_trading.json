@@ -1,6 +1,15 @@
 {
   "BBOB": [
     {
+      "date": "23/12/2026",
+      "sessionNumber": "230",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 2,
+      "shares": 196442,
+      "value": 496998
+    },
+    {
       "date": "06/12/2026",
       "sessionNumber": "218",
       "market": "النظامي",
@@ -6604,6 +6613,15 @@
   ],
   "TASC": [
     {
+      "date": "23/12/2026",
+      "sessionNumber": "230",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 7,
+      "shares": 288010,
+      "value": 3956237
+    },
+    {
       "date": "17/12/2026",
       "sessionNumber": "226",
       "market": "النظامي",
@@ -10042,6 +10060,15 @@
     }
   ],
   "BNOI": [
+    {
+      "date": "23/12/2026",
+      "sessionNumber": "230",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 2,
+      "shares": 158280,
+      "value": 496999
+    },
     {
       "date": "03/12/2026",
       "sessionNumber": "217",
@@ -14675,6 +14702,15 @@
     }
   ],
   "BGUC": [
+    {
+      "date": "23/12/2026",
+      "sessionNumber": "230",
+      "market": "النظامي",
+      "direction": "buy",
+      "trades": 9,
+      "shares": 86919543,
+      "value": 25206667
+    },
     {
       "date": "22/12/2026",
       "sessionNumber": "229",
@@ -20820,6 +20856,15 @@
     }
   ],
   "OMWJ": [
+    {
+      "date": "23/12/2026",
+      "sessionNumber": "230",
+      "market": "النظامي",
+      "direction": "sell",
+      "trades": 1,
+      "shares": 3000,
+      "value": 354000
+    },
     {
       "date": "21/12/2026",
       "sessionNumber": "228",
