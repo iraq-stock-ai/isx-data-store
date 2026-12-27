@@ -1,6 +1,15 @@
 {
   "BBOB": [
     {
+      "date": "27/12/2026",
+      "sessionNumber": "231",
+      "market": "النظامي",
+      "direction": "sell",
+      "trades": 14,
+      "shares": 7002839,
+      "value": 16825372
+    },
+    {
       "date": "23/12/2026",
       "sessionNumber": "230",
       "market": "النظامي",
@@ -10061,6 +10070,15 @@
   ],
   "BNOI": [
     {
+      "date": "27/12/2026",
+      "sessionNumber": "231",
+      "market": "النظامي",
+      "direction": "sell",
+      "trades": 2,
+      "shares": 400000,
+      "value": 1230272
+    },
+    {
       "date": "23/12/2026",
       "sessionNumber": "230",
       "market": "النظامي",
@@ -12592,6 +12610,15 @@
   ],
   "IMAP": [
     {
+      "date": "27/12/2026",
+      "sessionNumber": "231",
+      "market": "النظامي",
+      "direction": "sell",
+      "trades": 8,
+      "shares": 1225000,
+      "value": 2327500
+    },
+    {
       "date": "19/10/2026",
       "sessionNumber": "184",
       "market": "النظامي",
@@ -12935,6 +12962,15 @@
     }
   ],
   "IBSD": [
+    {
+      "date": "27/12/2026",
+      "sessionNumber": "231",
+      "market": "النظامي",
+      "direction": "sell",
+      "trades": 1,
+      "shares": 279117,
+      "value": 1521187
+    },
     {
       "date": "13/12/2026",
       "sessionNumber": "222",
@@ -20667,6 +20703,15 @@
     }
   ],
   "BLAD": [
+    {
+      "date": "27/12/2026",
+      "sessionNumber": "231",
+      "market": "الثاني",
+      "direction": "buy",
+      "trades": 29,
+      "shares": 35000000,
+      "value": 2402624
+    },
     {
       "date": "17/11/2024",
       "sessionNumber": "212",
